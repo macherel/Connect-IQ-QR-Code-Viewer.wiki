@@ -1,8 +1,8 @@
 Store and display up to 8 QR codes on your Garmin watch.
 
-****************************************************************
 
-Instruction:
+## Instruction:
+
 1. Fill widget settings using Garmin Connect™ Mobile on your phone (to add new QR code)
     * Go to "Garmin Devices" > "[NAME OF YOUR WATCH]" > "Activities & App Management" > "Widgets" > "QR Code Viewer" > "SETTINGS"
     * Enable any value
@@ -14,9 +14,17 @@ Instruction:
 
 **Note :** To get value from an existing QR code (and copy it to settings), you can use a QR code reader on your phone (I personnaly use QRDroid on my android phone)
 
-**To generate QR code on your watch, it must be connected to your phone with an available data connexion**
 
-****************************************************************
+## Offline mode
+
+You can now configure the widget to be used **offline** (without your phone) in widget setting.
+
+Only the first QR code will be accessible offline without a valid token.
+
+Please make a donation and send me an email to get a valid token and have fully functionnal offline mode.
+
+
+## Contribute
 
 If you really enjoy this widget, please let me know by offering me a beer : https://www.paypal.me/macherel/3eur
 
