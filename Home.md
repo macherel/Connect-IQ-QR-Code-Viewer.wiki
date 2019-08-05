@@ -30,3 +30,5 @@ If you really enjoy this widget, please let me know by offering me a beer : http
 
 All contributions, translation, bug reports, bug fixes, documentation improvements, enhancements and ideas are welcome.
 
+Remember, if you have an idea or encounter any bugs feel free to report it here : https://github.com/macherel/Connect-IQ-QR-Code-Viewer/issues
+
