@@ -20,9 +20,9 @@ Store and display up to 8 QR codes on your Garmin watch.
 You can now configure the widget to be used **offline** (without your phone) in widget setting.
 
 Only the first QR code will be accessible offline without a valid token.
-
 Please make a donation and send me an email to get a valid token and have fully functionnal offline mode.
 
+**Important :**  If you are not in "offline mode", your phone needs an available data connexion to generate QR code on your watch
 
 ## Contribute
 
