@@ -39,22 +39,22 @@ Codes managed with this interface can be ordered by distance using your current 
 
 ## Settings
 
-| Name                    | Description                                                                                  |
-| ----------------------- | -------------------------------------------------------------------------------------------- |
-| Display label           | Display the label above the code                                                             |
-| Enable <n>              | If check the following code will appear in the selection menu                                |
-| Label <n>               | A short description of the current code                                                      |
-| Value <n>               | The value corresponding to the current code                                                  |
-| Type <n>                | The type of code (default: "qrcode"). [List of the supported types](https://github.com/metafloor/bwip-js/wiki/BWIPP-Barcode-Types) |
-| Retain menu index       | If checked, focus will be on the last selected code instead of the first one when you select a new code |
-| Customize QR code URL   | If checked and if offline mode is disabled, you can customize the service that produce code image |
-| QR code URL             | i.e. `https://api.qrserver.com/v1/create-qr-code/?size=${SIZE}x${SIZE}&amp;data=${DATA}&amp;margin=0` |
-| Size                    | Uses to adjust the size of the code displayed                                                |
-| Offset Y                | Deprecated                                                                                   |
-| Enable offline mode     | If checked, offline mode will be enabled. Internet connection is required only the first time the widget is loaded |
-| Token                   | Token required to have a full featured widget                                                |
-| Enable external data    | Allows you to synchronize the widget with the codes managed by [the web interface](https://data-manager.qrcode.macherel.fr/) |
-| Order codes by distance |  Allows you to order the codes managed from [the web interface](https://data-manager.qrcode.macherel.fr/) according to the current position |
+| Name                        | Description                                                                              |
+| --------------------------- | ---------------------------------------------------------------------------------------- |
+| **Display label**           | Display the label above the code                                                         |
+| **Enable &lt;n>**           | If check the following code will appear in the selection menu                            |
+| **Label &lt;n>**            | A short description of the current code                                                  |
+| **Value &lt;n>**            | The value corresponding to the current code                                              |
+| **Type &lt;n>**             | The type of code (default: "qrcode"). [List of the supported types](https://github.com/metafloor/bwip-js/wiki/BWIPP-Barcode-Types) |
+| **Retain menu index**       | If checked, focus will be on the last selected code instead of the first one when you select a new code |
+| **Customize QR code URL**   | If checked and if offline mode is disabled, you can customize the service that produce code image |
+| **QR code URL**             | i.e. `https://api.qrserver.com/v1/create-qr-code/?size=${SIZE}x${SIZE}&amp;data=${DATA}&amp;margin=0` |
+| **Size**                    | Uses to adjust the size of the code displayed                                            |
+| *Offset Y*                  | Deprecated                                                                               |
+| **Enable offline mode**     | If checked, offline mode will be enabled. Internet connection is required only the first time the widget is loaded |
+| **Token**                   | Token required to have a full featured widget                                            |
+| **Enable external data**    | Allows you to synchronize the widget with the codes managed by [the web interface](https://data-manager.qrcode.macherel.fr/) |
+| **Order codes by distance** |  Allows you to order the codes managed from [the web interface](https://data-manager.qrcode.macherel.fr/) according to the current position |
 
 ## Contribute
 
