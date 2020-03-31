@@ -42,7 +42,7 @@ Codes managed with this interface can be ordered by distance using your current 
 | Name                        | Description                                                                              |
 | --------------------------- | ---------------------------------------------------------------------------------------- |
 | **Display label**           | Display the label above the code                                                         |
-| **Enable &lt;n>**           | If check the following code will appear in the selection menu                            |
+| **Enable**                  | If check the following code will appear in the selection menu                            |
 | **Label &lt;n>**            | A short description of the current code                                                  |
 | **Value &lt;n>**            | The value corresponding to the current code                                              |
 | **Type &lt;n>**             | The type of code (default: "qrcode"). [List of the supported types](https://github.com/metafloor/bwip-js/wiki/BWIPP-Barcode-Types) |
