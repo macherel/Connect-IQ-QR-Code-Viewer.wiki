@@ -25,18 +25,6 @@ Please make a donation and send me an email to get a valid token and have fully 
 **Important :**  If you are not in "offline mode", your phone needs an available data connexion to generate QR code on your watch
 
 
-## Manage your codes using an advanced interface
-
-In the widget setting, fill the "token" field and enable "external data".
-Then you can manage your codes using https://data-manager.qrcode.macherel.fr/
-
-Using this interface, you can edit more precisely your codes and add break lines that are needed by VCard.
-You can also generate other type of code like Aztec code or barcodes.
-
-Codes managed with this interface can be ordered by distance using your current position. Only the 8th closest codes will be synchronized with your watch.
-
-**Important :** A valid token is required to use this interface.
-
 ## Settings
 
 | Name                        | Description                                                                              |
